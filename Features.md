@@ -3,7 +3,7 @@ The main feature of this calculator is the use of variables, there is a text are
 
 `PI = 3.14159`
 
-Each variable can be separated by a semicolon ';' or by a line break, the variables name must not contain numbers, the variables name are case sensitive, and if a variable is declared multiple times the last declaration will define its value.
+Each variable can be separated by a semicolon ';' or by a line break, the variables name must not contain numbers and are case sensitive. If a variable is declared multiple times the last declaration will define its value.
 
 # Save & Load
 The information of **Calcue** can be loaded and saved from/to a plain text file with the .calc extension, you can use your favorite text editor for making your own .calc file, it should have this structure:
@@ -26,8 +26,8 @@ The _Show History_ button will display all the functions' history in the variabl
 The interface has a dark and light theme and a expanded and compacted version, you can change those in the _Options_ tab.
 
 ## Shortcuts
-* ESC: Minimizes the program  
-* UP: Goes to the previous function  
-* DOWN: Goes to the next function  
+* ESC: Minimize the program  
+* UP: Go to the previous function  
+* DOWN: Go to the next function  
 * Ctrl + O: Open a new file  
 * Ctrl + S: Save the current file  

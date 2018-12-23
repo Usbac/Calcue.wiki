@@ -1,4 +1,4 @@
-Calcue comes with some predefined functions which could be useful. You can call them using the correspondent function name followed by a value, it can be inside parenthesis if it is necesary.
+Calcue comes with some predefined functions which could be useful. You can call them using the correspondent function name followed by a value, it can be inside parenthesis if it is necessary.
 
 * SQRT - The square root of a value
 * SIN / COS / TAN - The trigonometric sine / cosine / tangent of an angle
